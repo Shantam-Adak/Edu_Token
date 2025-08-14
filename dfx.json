@@ -1,0 +1,27 @@
+{
+  "canisters": {
+    "Sadak_token_backend": {
+      "candid": "src/Sadak_token_backend/Sadak_token_backend.did",
+      "package": "Sadak_token_backend",
+      "type": "rust"
+    },
+    "Sadak_token_frontend": {
+      "dependencies": [
+        "Sadak_token_backend"
+      ],
+      "source": [
+        "src/Sadak_token_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "Sadak_token_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
